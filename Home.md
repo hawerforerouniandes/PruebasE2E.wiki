@@ -1,1 +1,13 @@
-Welcome to the PruebasE2E wiki!
+# CYPRESS
+## Pros
+- Test
+
+## Contras
+- Test
+
+# KRAKEN
+## Pros
+- Test
+
+## Contras
+- Test
